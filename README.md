@@ -56,7 +56,7 @@ Este comando realiza las siguientes acciones:
 | Puerto | 27017 |
 | Usuario | admin |
 | Contraseña | MongoDB2026 |
-| Base de datos | proyecto |
+| Base de datos | Proyecto |
 | Authentication Database | admin |
 
 ### 2.3. Conexión desde MongoDB Compass
@@ -64,7 +64,7 @@ Este comando realiza las siguientes acciones:
 Abrir MongoDB Compass, seleccionar una nueva conexión e ingresar la siguiente URI:
 
 ```text
-mongodb://admin:MongoDB2026@localhost:27017/proyecto?authSource=admin
+mongodb://admin:MongoDB2026@localhost:27017/Proyecto?authSource=admin
 ```
 
 Finalmente, presionar el botón **Connect**.
@@ -119,49 +119,8 @@ Este comando realiza las siguientes acciones:
 6. Activar Trust Server Certificate.
 7. Presionar Connect.
 
-## 🐳 4. Administración de contenedores Docker
 
-### Verificar contenedores activos
-
-```powershell
-docker ps
-```
-
-### Listar todos los contenedores
-
-```powershell
-docker ps -a
-```
-
-### Iniciar las bases de datos
-
-```powershell
-docker start mongodb sqlserver
-```
-
-### Detener las bases de datos
-
-```powershell
-docker stop mongodb sqlserver
-```
-
-### Reiniciar las bases de datos
-
-```powershell
-docker restart mongodb sqlserver
-```
-
-### Consultar los logs
-
-```powershell
-docker logs mongodb
-```
-
-```powershell
-docker logs sqlserver
-```
-
-## 🚀 5. Ejecutar el proyecto Spring Boot
+## 🚀 4. Ejecutar el proyecto Spring Boot
 
 Ubicarse en el directorio del proyecto que contiene el archivo `pom.xml`.
 
@@ -195,23 +154,13 @@ http://localhost:8080
 
 Siempre que no se haya configurado otro puerto.
 
-## 📊 6. Resumen de servicios
+## 📊 5. Resumen de servicios
 
 | Servicio | Host | Puerto |
 |---|---|---|
 | Spring Boot | localhost | 8080 |
 | MongoDB 8.0 | localhost | 27017 |
 | SQL Server 2022 | localhost | 1433 |
-
-## ⚠️ 7. Consideraciones importantes
-
-- Docker Desktop debe estar ejecutándose antes de iniciar las bases de datos.
-- Los comandos de creación de contenedores se ejecutan una sola vez.
-- Si los contenedores ya existen, utilizar `docker start`.
-- Los volúmenes Docker permiten conservar la información de las bases de datos.
-- Las contraseñas proporcionadas son exclusivamente para entornos locales de desarrollo y aprendizaje.
-- No utilizar estas credenciales en ambientes de producción.
-- Se recomienda restringir los puertos de las bases de datos a localhost cuando no se requiera acceso desde otros equipos.
 
 ---
 
